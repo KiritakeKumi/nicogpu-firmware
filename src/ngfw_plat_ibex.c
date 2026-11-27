@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-2.0
 // nicoGPU CP firmware -- Ibex (RV32) platform implementation.
 //
 // Every access goes through the port map documented in ngfw_plat.h /

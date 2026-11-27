@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-2.0
 // nicoGPU CP firmware -- core: context, register block, ring/IB event loop.
 //
 // Observable semantics are a line-by-line port of the functional model

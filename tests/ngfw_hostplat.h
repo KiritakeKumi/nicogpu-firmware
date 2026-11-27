@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-2.0
 // Host-side platform for the CP firmware golden-vector tests.
 //
 // Simulates just enough of the device for the firmware core: per-VMID flat

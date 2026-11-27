@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-2.0
 // nicoGPU CP firmware -- packet parsing and execution.
 //
 // Line-by-line port of Cp::exec_packet / Cp::exec_indirect / Cp::dispatch /

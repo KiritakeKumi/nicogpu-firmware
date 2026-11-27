@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-2.0
 // nicoGPU CP firmware -- Ibex entry point: boot handshake and event loop.
 //
 // Runs on the real core after the boot ROM jumped to the image, and -- built

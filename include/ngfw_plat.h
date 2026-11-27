@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-2.0
 // nicoGPU CP firmware -- platform abstraction layer.
 //
 // The firmware core (ngfw_core.c / ngfw_pkt.c) is pure C99 with no libc and

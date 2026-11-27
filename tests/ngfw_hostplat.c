@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-2.0
 // Host-side platform for the CP firmware golden-vector tests -- implementation.
 #include "ngfw_hostplat.h"
 

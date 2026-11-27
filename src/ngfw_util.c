@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-2.0
 // nicoGPU CP firmware -- freestanding memory helpers (no libc on the target).
 #include "ngfw_internal.h"
 

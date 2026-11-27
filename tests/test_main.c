@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-2.0
 // CP firmware golden-vector test runner (host only).
 //
 // Each vector file is a scenario written against

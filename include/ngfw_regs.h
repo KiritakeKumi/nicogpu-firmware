@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-2.0
 // nicoGPU CP firmware -- BAR0 register offsets used by the firmware.
 //
 // Values follow the CP block of the command-stream register map (v0.2,

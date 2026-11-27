@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-2.0
 """Undefined-symbol audit of the CP firmware objects.
 
 The firmware image is freestanding: no libc, and (until crt0 and the
