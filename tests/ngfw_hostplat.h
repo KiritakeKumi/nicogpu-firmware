@@ -1,4 +1,5 @@
-// SPDX-License-Identifier: GPL-2.0
+// SPDX-License-Identifier: GPL-2.0-only OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // Host-side platform for the CP firmware golden-vector tests.
 //
 // Simulates just enough of the device for the firmware core: per-VMID flat

@@ -1,4 +1,5 @@
-// SPDX-License-Identifier: GPL-2.0
+// SPDX-License-Identifier: GPL-2.0-only OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // nicoGPU CP firmware -- public interface of the firmware core.
 //
 // The core implements the CP of command stream v0.2 (frozen) with the semantics of the functional

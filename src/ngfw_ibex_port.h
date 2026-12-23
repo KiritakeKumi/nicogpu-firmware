@@ -1,4 +1,5 @@
-// SPDX-License-Identifier: GPL-2.0
+// SPDX-License-Identifier: GPL-2.0-only OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // nicoGPU CP firmware -- Ibex private port offsets and MMIO accessors.
 //
 // Single source for the firmware side; the RTL counterpart is the CP port

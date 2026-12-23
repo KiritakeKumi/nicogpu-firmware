@@ -1,3 +1,5 @@
+/* SPDX-License-Identifier: GPL-2.0-only OR LicenseRef-NICOWORKS-Commercial */
+/* Copyright (c) 2026 Kiritake Kumi */
 /* nicoGPU CP firmware -- Ibex RV32 start-up (PROVISIONAL, not built in CI).
  *
  * Entry from the boot ROM / reset vector.  Sets up the stack, clears .bss,

@@ -1,3 +1,5 @@
+/* SPDX-License-Identifier: GPL-2.0-only OR LicenseRef-NICOWORKS-Commercial */
+/* Copyright (c) 2026 Kiritake Kumi */
 /* nicoGPU CP firmware -- Ibex link script (PROVISIONAL sizes).
  * IMEM 64 KiB and DMEM 32 KiB are placeholders;
  * ci-riscv.yml enforces the 64 KiB code budget on the objects.

@@ -1,4 +1,5 @@
-// SPDX-License-Identifier: GPL-2.0
+// SPDX-License-Identifier: GPL-2.0-only OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // nicoGPU CP firmware -- internal state shared by ngfw_core.c and ngfw_pkt.c.
 // Not installed; not part of the firmware's public surface.
 #ifndef NGFW_INTERNAL_H

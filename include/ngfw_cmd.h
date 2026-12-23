@@ -1,4 +1,5 @@
-// SPDX-License-Identifier: GPL-2.0
+// SPDX-License-Identifier: GPL-2.0-only OR LicenseRef-NICOWORKS-Commercial
+// Copyright (c) 2026 Kiritake Kumi
 // nicoGPU CP firmware -- command-stream constants, command stream v0.3 (frozen).
 //
 // Generated file -- DO NOT EDIT.
